@@ -1,0 +1,5 @@
+node_modules/
+.auto/
+.DS_Store
+*.log
+coverage/
