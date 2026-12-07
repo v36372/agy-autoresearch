@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "autoresearch",
+  "displayName": "Autoresearch",
+  "version": "0.1.0",
+  "description": "Autonomous optimization experiment loops with metric tracking, Pareto frontiers, clean git commits/reverts, and live dashboards.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/autoresearch optimize unit test runtime, monitor correctness",
+    "/autoresearch optimize build latency and bundle size on a Pareto frontier",
+    "/autoresearch-finalize group kept experiments into reviewable branches"
+  ],
+  "author": {
+    "name": "agy-autoresearch contributors",
+    "url": "https://github.com/davebcn87/pi-autoresearch"
+  },
+  "license": "MIT",
+  "keywords": [
+    "autoresearch",
+    "experiments",
+    "optimization",
+    "benchmarks",
+    "pareto"
+  ]
+}

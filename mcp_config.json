@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "engine": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/scripts/mcp-server.mjs"],
+      "timeoutSeconds": -1,
+      "tools": {
+        "experiment_set": {
+          "eager": true,
+          "background": "off"
+        },
+        "experiment": {
+          "eager": true,
+          "background": "off"
+        }
+      }
+    }
+  }
+}
